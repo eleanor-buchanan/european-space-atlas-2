@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>European Space Network Atlas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>🛰️ European Space Network Atlas</h1>
+            <p class="subtitle">Real-time directory of ESA member space agencies</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="content-grid">
+            <!-- Map Section -->
+            <section class="map-section">
+                <h2>Interactive Map</h2>
+                <div id="map" class="map-container"></div>
+            </section>
+
+            <!-- Data Table Section -->
+            <section class="table-section">
+                <h2>Space Agencies Directory</h2>
+                <div class="table-controls">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-box" 
+                        placeholder="Search agencies, countries..."
+                    >
+                    <span id="recordCount" class="record-count"></span>
+                </div>
+                <div class="table-wrapper">
+                    <table id="agenciesTable" class="agencies-table">
+                        <thead>
+                            <tr>
+                                <th data-sortable="true">Agency Name</th>
+                                <th data-sortable="true">City</th>
+                                <th data-sortable="true">Country</th>
+                                <th data-sortable="true">Address</th>
+                                <th>Latitude</th>
+                                <th>Longitude</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Mission Control - European Space Network Atlas. Data last updated: <span id="lastUpdated">Loading...</span></p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+[
+  {
+    "name": "French National Centre for Space Studies (CNES)",
+    "city": "Paris",
+    "country": "France",
+    "address": "18 Avenue Édouard Belin, 31401 Toulouse, France",
+    "latitude": 43.5628,
+    "longitude": 1.4844
+  },
+  {
+    "name": "German Aerospace Center (DLR)",
+    "city": "Cologne",
+    "country": "Germany",
+    "address": "Linder Höhe, 51147 Cologne, Germany",
+    "latitude": 50.9355,
+    "longitude": 6.9815
+  },
+  {
+    "name": "Italian Space Agency (ASI)",
+    "city": "Rome",
+    "country": "Italy",
+    "address": "Via del Politecnico, 00133 Rome, Italy",
+    "latitude": 41.8560,
+    "longitude": 12.5957
+  },
+  {
+    "name": "Belgian Federal Science Policy Office (BELSPO)",
+    "city": "Brussels",
+    "country": "Belgium",
+    "address": "WTC III, 21 Boulevard du Roi Albert II, 1210 Brussels, Belgium",
+    "latitude": 50.8530,
+    "longitude": 4.3707
+  },
+  {
+    "name": "Spanish National Research Council (CSIC)",
+    "city": "Madrid",
+    "country": "Spain",
+    "address": "Serrano 144, 28006 Madrid, Spain",
+    "latitude": 40.4419,
+    "longitude": -3.6852
+  },
+  {
+    "name": "Dutch Space Agency (NSAU)",
+    "city": "Utrecht",
+    "country": "Netherlands",
+    "address": "Mendelssohnplein 1, 3511 MG Utrecht, Netherlands",
+    "latitude": 52.0976,
+    "longitude": 5.1213
+  },
+  {
+    "name": "United Kingdom Space Agency (UKSA)",
+    "city": "Swindon",
+    "country": "United Kingdom",
+    "address": "North Star Avenue, Swindon SN2 1DJ, United Kingdom",
+    "latitude": 51.5754,
+    "longitude": -1.7727
+  },
+  {
+    "name": "Swedish National Space Agency (SNSA)",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "address": "Södermalm, Stockholm, Sweden",
+    "latitude": 59.3293,
+    "longitude": 18.0686
+  },
+  {
+    "name": "Hellenic Space Agency (HSA)",
+    "city": "Athens",
+    "country": "Greece",
+    "address": "Mesogion Avenue, Athens, Greece",
+    "latitude": 37.9838,
+    "longitude": 23.7275
+  },
+  {
+    "name": "Danish National Space Committee",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "address": "City Hall Square, 1550 Copenhagen, Denmark",
+    "latitude": 55.6761,
+    "longitude": 12.5683
+  },
+  {
+    "name": "Swiss State Secretariat for Education, Research and Innovation (SERI)",
+    "city": "Bern",
+    "country": "Switzerland",
+    "address": "Einsteinstrasse 2, 3003 Bern, Switzerland",
+    "latitude": 46.9479,
+    "longitude": 7.4474
+  },
+  {
+    "name": "Austrian Federal Ministry of Transport, Innovation and Technology",
+    "city": "Vienna",
+    "country": "Austria",
+    "address": "Radetzkystrasse 2, 1030 Vienna, Austria",
+    "latitude": 48.2082,
+    "longitude": 16.3738
+  },
+  {
+    "name": "Portuguese Foundation for Science and Technology (FCT)",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "address": "Avenida D. Carlos I, 126, 1249-074 Lisbon, Portugal",
+    "latitude": 38.7223,
+    "longitude": -9.1393
+  },
+  {
+    "name": "Czech Space Office (CSO)",
+    "city": "Prague",
+    "country": "Czech Republic",
+    "address": "Na Poříčí, 1035/3, 110 00 Prague 1, Czech Republic",
+    "latitude": 50.0755,
+    "longitude": 14.4378
+  },
+  {
+    "name": "Romanian Space Agency (ROSA)",
+    "city": "Bucharest",
+    "country": "Romania",
+    "address": "3 Iuliu Maniu Street, District 6, 061071 Bucharest, Romania",
+    "latitude": 44.4268,
+    "longitude": 26.1025
+  },
+  {
+    "name": "Polish Space Agency (POLSA)",
+    "city": "Warsaw",
+    "country": "Poland",
+    "address": "ul. Zwirki i Wigury 9, 02-089 Warsaw, Poland",
+    "latitude": 52.0900,
+    "longitude": 21.0894
+  },
+  {
+    "name": "Hungarian Space Office",
+    "city": "Budapest",
+    "country": "Hungary",
+    "address": "Pf. 35, 1525 Budapest, Hungary",
+    "latitude": 47.4979,
+    "longitude": 19.0402
+  },
+  {
+    "name": "Finnish Geospatial Research Institute (FGI)",
+    "city": "Masala",
+    "country": "Finland",
+    "address": "Geodeetinrinne 2, 02430 Masala, Finland",
+    "latitude": 60.2283,
+    "longitude": 24.6650
+  },
+  {
+    "name": "Irish Centre for High-End Computing (ICHEC)",
+    "city": "Dublin",
+    "country": "Ireland",
+    "address": "Dublin City University, Glasnevin, Dublin 9, Ireland",
+    "latitude": 53.3838,
+    "longitude": -6.2295
+  },
+  {
+    "name": "Croatian Space Agency (CSA)",
+    "city": "Zagreb",
+    "country": "Croatia",
+    "address": "Hektorovićeva 2, 10000 Zagreb, Croatia",
+    "latitude": 45.8150,
+    "longitude": 16.0226
+  },
+  {
+    "name": "Slovenian Space Office",
+    "city": "Ljubljana",
+    "country": "Slovenia",
+    "address": "Jamova 39, 1000 Ljubljana, Slovenia",
+    "latitude": 46.0569,
+    "longitude": 14.5058
+  },
+  {
+    "name": "Bulgarian Academy of Sciences - Space Research Institute",
+    "city": "Sofia",
+    "country": "Bulgaria",
+    "address": "1113 Sofia, Bulgaria",
+    "latitude": 42.7339,
+    "longitude": 23.3808
+  },
+  {
+    "name": "European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT)",
+    "city": "Darmstadt",
+    "country": "Germany",
+    "address": "Eumetsat Allee 1, 64295 Darmstadt, Germany",
+    "latitude": 49.9847,
+    "longitude": 8.6370
+  },
+  {
+    "name": "European Space Agency (ESA) - Headquarters",
+    "city": "Paris",
+    "country": "France",
+    "address": "8-10 Rue Mario Nikis, 75738 Paris Cedex 15, France",
+    "latitude": 48.8262,
+    "longitude": 2.2292
+  },
+  {
+    "name": "Norwegian Space Agency",
+    "city": "Oslo",
+    "country": "Norway",
+    "address": "PO Box 113, Skøyen, 0212 Oslo, Norway",
+    "latitude": 59.9139,
+    "longitude": 10.6841
+  }
+]

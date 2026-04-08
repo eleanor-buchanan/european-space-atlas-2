@@ -1,0 +1,373 @@
+/* =======================
+   Global Styles
+   ======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #0066cc;
+    --primary-dark: #0052a3;
+    --accent-color: #ff6b35;
+    --bg-light: #f5f5f5;
+    --bg-white: #ffffff;
+    --text-dark: #2c3e50;
+    --text-gray: #7f8c8d;
+    --border-color: #e1e8ed;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.15);
+    --transition: all 0.3s ease;
+}
+
+html, body {
+    height: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    line-height: 1.6;
+}
+
+/* =======================
+   Header
+   ======================= */
+.header {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    padding: 3rem 0;
+    box-shadow: var(--shadow-lg);
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.95;
+    font-weight: 300;
+}
+
+/* =======================
+   Container & Layout
+   ======================= */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+/* =======================
+   Sections
+   ======================= */
+section {
+    background: var(--bg-white);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+    border-bottom: 3px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* =======================
+   Map Section
+   ======================= */
+.map-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.map-container {
+    height: 600px;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    flex-grow: 1;
+    margin-top: 1rem;
+}
+
+/* =======================
+   Table Section
+   ======================= */
+.table-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.table-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.search-box {
+    flex: 1;
+    min-width: 200px;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.search-box:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+}
+
+.record-count {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+    white-space: nowrap;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 6px;
+    box-shadow: var(--shadow);
+}
+
+/* =======================
+   Table Styling
+   ======================= */
+.agencies-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.agencies-table thead {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.agencies-table th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: var(--transition);
+}
+
+.agencies-table th[data-sortable="true"]:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.agencies-table th::after {
+    content: '';
+    margin-left: 0.5rem;
+    display: inline-block;
+    width: 0.8rem;
+    height: 0.8rem;
+    opacity: 0.5;
+}
+
+.agencies-table th[data-sortable="true"]:hover::after {
+    content: '↕';
+    opacity: 1;
+}
+
+.agencies-table tbody tr {
+    border-bottom: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+
+.agencies-table tbody tr:hover {
+    background-color: rgba(0, 102, 204, 0.05);
+}
+
+.agencies-table td {
+    padding: 1rem;
+}
+
+.agencies-table td:first-child {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* =======================
+   Footer
+   ======================= */
+.footer {
+    background: var(--text-dark);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    font-size: 0.95rem;
+}
+
+/* =======================
+   Leaflet Popup Customization
+   ======================= */
+.leaflet-popup-content {
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.leaflet-popup-content h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+}
+
+.leaflet-popup-content p {
+    margin: 0.5rem 0;
+}
+
+/* =======================
+   Responsive Design
+   ======================= */
+@media (max-width: 1024px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .map-container {
+        height: 450px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 1.8rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    section {
+        padding: 1.5rem;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+
+    .map-container {
+        height: 350px;
+    }
+
+    .table-controls {
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .agencies-table {
+        font-size: 0.85rem;
+    }
+
+    .agencies-table th,
+    .agencies-table td {
+        padding: 0.75rem 0.5rem;
+    }
+
+    .container {
+        padding: 0 1rem;
+    }
+
+    .content-grid {
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 1.5rem 0;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.25rem;
+    }
+
+    section {
+        padding: 1rem;
+    }
+
+    section h2 {
+        font-size: 1.2rem;
+    }
+
+    .map-container {
+        height: 300px;
+    }
+
+    .agencies-table {
+        font-size: 0.8rem;
+    }
+
+    .agencies-table th,
+    .agencies-table td {
+        padding: 0.5rem 0.25rem;
+    }
+
+    .record-count {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* =======================
+   Utility Classes
+   ======================= */
+.hidden {
+    display: none;
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem;
+    color: var(--text-gray);
+}
+
+.error {
+    background-color: #fee;
+    color: #c33;
+    padding: 1rem;
+    border-radius: 6px;
+    margin: 1rem 0;
+    border-left: 4px solid #c33;
+}
+
+.success {
+    background-color: #efe;
+    color: #3c3;
+    padding: 1rem;
+    border-radius: 6px;
+    margin: 1rem 0;
+    border-left: 4px solid #3c3;
+}
